@@ -2,7 +2,7 @@
 
 set -euo pipefail
 
-dnf install nginx
+dnf install -y nginx
 
 systemctl enable nginx
 
