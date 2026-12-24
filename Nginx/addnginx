@@ -4,7 +4,7 @@ set -euo pipefail
 
 cp nginx-stable.repo /etc/yum.repos.d/
 
-dnf install -y nginx
+dnf install -y nginx nginx-module-njs
 
 systemctl start nginx
 
