@@ -2,9 +2,13 @@
 
 set -euo pipefail
 
+cp nginx-stable.repo /etc/yum.repos.d/
+
 dnf install -y nginx
+
+systemctl start nginx
 
 systemctl enable nginx
 
-systemctl start nginx
+systemctl status nginx
 
